@@ -18,3 +18,8 @@ Bugfixes
 * Fixed a regression in Django 6.0 where ``auto_now_add`` field values were not
   populated during ``INSERT`` operations, due to incorrect parameters passed to
   ``field.pre_save()`` (:ticket:`36847`).
+
+:mod:`django.shortcuts`
+~~~~~~~~~~~~~~~~~~~~~~~
+
+* The new :func:`django.shortcuts.make_toast` function returns ``'toast'``.
